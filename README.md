@@ -25,3 +25,7 @@ For typesetting only, compile paper.typ with Typst 0.15.2, Libertinus Serif, Ari
 
 英文稿第 8 至 12 页为多峰唯一性证明。可优先复核复角动量插值的有界型条件、端点对数项的符号与反平方尾项的幂次。第 3 至 4 页反例仅适用于电磁透射数据。论文和复现材料按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布。
 
+
+## Citation
+
+张皓钦 (2026). *Two-field greybody rigidity for spherical black-hole exteriors*, version 1.0.0. Zenodo. [10.5281/zenodo.25465297](https://doi.org/10.5281/zenodo.25465297). [Public record and files](https://zenodo.org/records/25465297). The archived source bundle matches the initial commit a96320d. The v1.0.0 tag adds citation metadata.

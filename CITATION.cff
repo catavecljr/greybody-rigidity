@@ -5,9 +5,10 @@ authors:
   - family-names: "张"
     given-names: "皓钦"
     affiliation: "Shanghai Jiao Tong University"
-version: "1.0.0"
+version: "1.1.0"
 date-released: 2026-12-21
-doi: "10.5281/zenodo.25465297"
-url: "https://zenodo.org/records/25465297"
+doi: "10.5281/zenodo.25470887"
+url: "https://zenodo.org/records/25470887"
 repository-code: "https://github.com/catavecljr/greybody-rigidity"
 license: CC-BY-4.0
+

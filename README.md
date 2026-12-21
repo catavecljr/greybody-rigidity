@@ -1,6 +1,6 @@
 # Two-field greybody rigidity for spherical black-hole exteriors
 
-张皓钦 · Shanghai Jiao Tong University · Preprint v1 · 21 December 2026
+张皓钦 · Shanghai Jiao Tong University · Preprint v1.1.0 · 21 December 2026
 
 [English preprint](paper.pdf) · [中文图解](guide.pdf) · [Computational checks](checks.txt)
 
@@ -23,9 +23,12 @@ For typesetting only, compile paper.typ with Typst 0.15.2, Libertinus Serif, Ari
 
 ## 复核提示
 
-英文稿第 8 至 12 页为多峰唯一性证明。可优先复核复角动量插值的有界型条件、端点对数项的符号与反平方尾项的幂次。第 3 至 4 页反例仅适用于电磁透射数据。论文和复现材料按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布。
+英文稿第 5 节为多峰唯一性证明。可优先复核复角动量插值的有界型条件、端点对数项的符号与反平方尾项的幂次。第 3 节反例仅适用于电磁透射数据。论文和复现材料按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 发布。
 
 
 ## Citation
 
-张皓钦 (2026). *Two-field greybody rigidity for spherical black-hole exteriors*, version 1.0.0. Zenodo. [10.5281/zenodo.25465297](https://doi.org/10.5281/zenodo.25465297). [Public record and files](https://zenodo.org/records/25465297). The archived source bundle matches the initial commit a96320d. The v1.0.0 tag adds citation metadata.
+张皓钦 (2026). *Two-field greybody rigidity for spherical black-hole exteriors*. Zenodo. [All versions](https://doi.org/10.5281/zenodo.25465296). [Original release](https://doi.org/10.5281/zenodo.25465297).
+
+Version 1.1.0 reformats the manuscript, clarifies the exposition, numbers equations and tables, and revises references. The mathematical claims, computations and data are unchanged.
+[Version 1.1.0 on Zenodo](https://doi.org/10.5281/zenodo.25470887)
